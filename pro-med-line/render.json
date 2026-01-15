@@ -1,0 +1,8 @@
+{
+  "name": "promedline-frontend",
+  "buildCommand": "npm install --legacy-peer-deps && npm run build",
+  "startCommand": "npm run serve",
+  "env": {
+    "NODE_VERSION": "18"
+  }
+}
