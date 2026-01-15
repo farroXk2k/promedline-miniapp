@@ -1,0 +1,6 @@
+.header-item svg {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+    fill: #42c8c5; 
+}

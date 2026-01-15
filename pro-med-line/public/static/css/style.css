@@ -1,0 +1,1638 @@
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Light.eot');
+    src: local('TT Firs Neue Light'), local('../fonts/TTFirsNeue-Light'),
+    url('../fonts/TTFirsNeue-Light.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Light.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Light.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'PPNeueMachina';
+    src: url('../fonts/PPNeueMachina-Light.otf');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'PPNeueMachina';
+    src: url('../fonts/PPNeueMachina-Regular.otf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'PPNeueMachina';
+    src: url('../fonts/PPNeueMachina-Ultrabold.otf');
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: 'Oddval';
+    src: url('../fonts/Oddval-SemiBold.otf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Regular.eot');
+    src: local('TT Firs Neue Regular'), local('../fonts/TTFirsNeue-Regular'),
+    url('../fonts/TTFirsNeue-Regular.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Regular.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Regular.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-BoldItalic.eot');
+    src: local('TT Firs Neue Bold Italic'), local('../fonts/TTFirsNeue-BoldItalic'),
+    url('../fonts/TTFirsNeue-BoldItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-BoldItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-BoldItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-DemiBoldItalic.eot');
+    src: local('TT Firs Neue DemiBold Italic'), local('../fonts/TTFirsNeue-DemiBoldItalic'),
+    url('../fonts/TTFirsNeue-DemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-DemiBoldItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-DemiBoldItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-DemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-ExtraLight.eot');
+    src: local('TT Firs Neue ExtraLight'), local('../fonts/TTFirsNeue-ExtraLight'),
+    url('../fonts/TTFirsNeue-ExtraLight.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-ExtraLight.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-ExtraLight.woff') format('woff'),
+    url('../fonts/TTFirsNeue-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-ThinItalic.eot');
+    src: local('TT Firs Neue Thin Italic'), local('../fonts/TTFirsNeue-ThinItalic'),
+    url('../fonts/TTFirsNeue-ThinItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-ThinItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-ThinItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-MediumItalic.eot');
+    src: local('TT Firs Neue Medium Italic'), local('../fonts/TTFirsNeue-MediumItalic'),
+    url('../fonts/TTFirsNeue-MediumItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-MediumItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-MediumItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-DemiBold.eot');
+    src: local('TT Firs Neue DemiBold'), local('../fonts/TTFirsNeue-DemiBold'),
+    url('../fonts/TTFirsNeue-DemiBold.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-DemiBold.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-DemiBold.woff') format('woff'),
+    url('../fonts/TTFirsNeue-DemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-BlackItalic.eot');
+    src: local('TT Firs Neue Black Italic'), local('../fonts/TTFirsNeue-BlackItalic'),
+    url('../fonts/TTFirsNeue-BlackItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-BlackItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-BlackItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-LightItalic.eot');
+    src: local('TT Firs Neue Light Italic'), local('../fonts/TTFirsNeue-LightItalic'),
+    url('../fonts/TTFirsNeue-LightItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-LightItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-LightItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-ExtraLightItalic.eot');
+    src: local('TT Firs Neue ExtraLight Italic'), local('../fonts/TTFirsNeue-ExtraLightItalic'),
+    url('../fonts/TTFirsNeue-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-ExtraLightItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-ExtraLightItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-ExtraLightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Bold.eot');
+    src: local('TT Firs Neue Bold'), local('../fonts/TTFirsNeue-Bold'),
+    url('../fonts/TTFirsNeue-Bold.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Bold.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Bold.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-ExtraBold.eot');
+    src: local('TT Firs Neue ExtraBold'), local('../fonts/TTFirsNeue-ExtraBold'),
+    url('../fonts/TTFirsNeue-ExtraBold.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-ExtraBold.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-ExtraBold.woff') format('woff'),
+    url('../fonts/TTFirsNeue-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Medium.eot');
+    src: local('TT Firs Neue Medium'), local('../fonts/TTFirsNeue-Medium'),
+    url('../fonts/TTFirsNeue-Medium.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Medium.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Medium.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Thin.eot');
+    src: local('TT Firs Neue Thin'), local('../fonts/TTFirsNeue-Thin'),
+    url('../fonts/TTFirsNeue-Thin.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Thin.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Thin.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-ExtraBoldItalic.eot');
+    src: local('TT Firs Neue ExtraBold Italic'), local('../fonts/TTFirsNeue-ExtraBoldItalic'),
+    url('../fonts/TTFirsNeue-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-ExtraBoldItalic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-ExtraBoldItalic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-ExtraBoldItalic.ttf') format('truetype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Black.eot');
+    src: local('TT Firs Neue Black'), local('../fonts/TTFirsNeue-Black'),
+    url('../fonts/TTFirsNeue-Black.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Black.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Black.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT Firs Neue';
+    src: url('../fonts/TTFirsNeue-Italic.eot');
+    src: local('TT Firs Neue Italic'), local('../fonts/TTFirsNeue-Italic'),
+    url('../fonts/TTFirsNeue-Italic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/TTFirsNeue-Italic.woff2') format('woff2'),
+    url('../fonts/TTFirsNeue-Italic.woff') format('woff'),
+    url('../fonts/TTFirsNeue-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+header {
+    margin-top: 12px;
+}
+
+.header__logo {
+    width: 30px;
+    height: 25px;
+    margin-left: 4vw;
+}
+
+.header__bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f5f7f9;
+    padding: 10px 0;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.header__bottomq {
+    display: flex;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    padding: 10px 0;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f5f7f9;
+    flex-flow: row;
+}
+
+.bin-on-wheels-empty {
+    margin-left: auto;
+    margin-right: auto;
+    width: 48px;
+    height: 48px;
+    margin-top: 20px;
+}
+
+.friend {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 48px;
+    height: 48px;
+}
+
+.container {
+    margin-left: 5vw;
+    margin-top: 20px;
+    width: 80vw;
+    color: #A2ACB0;
+    font-size: 14px;
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Hide the browser's default checkbox */
+.container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+    border-radius: 6px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: #eee;
+    transition: 0.1s all ease-in-out;
+}
+
+/* On mouse-over, add a grey background color */
+.container:hover input ~ .checkmark {
+    transition: 0.1s all ease-in-out;
+    background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+.container input:checked ~ .checkmark {
+    transition: 0.1s all ease-in-out;
+    background-color: #43D5CA;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: block;
+    opacity: 0%;
+    transition: 0.15s all ease-in-out;
+}
+
+/* Show the checkmark when checked */
+.container input:checked ~ .checkmark:after {
+    opacity: 100%;
+}
+
+/* Style the checkmark/indicator */
+.container .checkmark:after {
+    left: 8px;
+    top: 5px;
+
+    width: 9px;
+    height: 14px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+    transition: 0.2s all linear;
+}
+
+.submit-order-btn {
+    background-color: #43D5CA;
+    color: #ffffff;
+    width: 75vw;
+    margin-top: 10px;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    border-radius: 12px;
+    font-weight: 700;
+    border: 0px solid black;
+    height: 42px;
+}
+
+.header-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #8fa7a7;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.header-item > img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+    fill: #42c8c5;
+}
+
+.header-item svg {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+    fill: #42c8c5;
+}
+
+
+.header__top {
+    display: flex;
+}
+
+.header__p {
+    margin-left: 1vh;
+    font-family: 'Montserrat';
+}
+
+.header__top > a {
+    color: black;
+    display: flex;
+    text-decoration: none;
+}
+
+.header__span {
+    font-weight: 500;
+}
+
+.action {
+    display: flex;
+    box-shadow: 0px 32px 64px 0px #0000000A;
+    box-shadow: 0px 0px 2px 1px #00000005;
+    gap: 20px;
+    background: #F5F6FA;
+    line-height: 1;
+}
+
+.date-action {
+    margin-top: 40px;
+    color: #43D5CA;
+    font-size: 10.8px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.label-action {
+    font-size: 24px;
+    font-weight: 600;
+    color: #272727;
+}
+
+.switch-action {
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100px;
+    height: 30px;
+}
+
+input {
+    outline: 0;
+}
+
+.filter {
+    background-color: white;
+    border-radius: 12px;
+    border: 0;
+    padding: 10px;
+    width: 90vw;
+}
+
+input[type="radio"] {
+    appearance: none;
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #999;
+    transition: 0.2s all linear;
+    outline: none;
+    margin-right: 0px;
+    position: relative;
+    top: 4px;
+}
+
+input[type="radio"]:checked {
+    border: 5px solid #007AFF
+}
+
+.action > img {
+    width: 30vw;
+    height: 200px;
+    border-bottom-right-radius: 30px;
+    transform: scaleX(-1);
+    object-fit: cover;
+}
+
+.more__action {
+    margin-top: 25px;
+    background: #43D5CA;
+    border: 0;
+    min-width: 34px;
+    padding: 8px 12px 8px 12px;
+    gap: 6px;
+    border-radius: 20px;
+    color: #FFFFFF;
+    font-family: 'Oddval';
+    font-weight: 600;
+
+}
+
+.korzina_svg {
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.lupa__svg {
+    width: auto;
+    height: 16px;
+}
+
+.input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 90vw;
+    background-color: #f5f7f9;
+    border-radius: 20px;
+    margin-top: 16px;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 8px 8px 8px 40px;
+    border: none;
+    border-radius: 20px;
+    font-size: 17px;
+    outline: none;
+    background-color: transparent;
+    color: #8fa7a7;
+    text-align: center;
+    font-family: 'Montserrat';
+}
+
+.input-container svg {
+    position: absolute;
+    left: 4vw;
+    width: auto;
+    height: 14px;
+    fill: #8fa7a7;
+}
+
+.vizov {
+    overflow: hidden;
+    background-color: #43D5CA;
+    margin-top: 56px;
+    display: flex;
+    width: 90vw;
+    border-radius: 2vh;
+    height: 165px;
+}
+
+.call_on_home {
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+    border-radius: 16px;
+    width: 150px;
+    padding: 8px;
+    margin-top: 32px;
+    font-family: 'Oddval';
+    font-size: 3vw;
+    color: var(--Custom-plain_foreground, #000000CC);
+    font-weight: 600;;
+}
+
+.p__kat {
+    font-weight: 600;
+    font-size: 17px;
+    font-family: 'TT Firs Neue';
+}
+
+.main__container {
+    margin-left: 10vw;
+    margin-top: 20px;
+}
+
+.p__first__container {
+    color: #FAFAFA;
+    font-size: 5vw;
+    font-family: 'Montserrat';
+    font-weight: 800;
+    line-height: 5vw;
+}
+
+.p__second__stock {
+    font-size: 15px;
+    margin-left: 10%;
+}
+
+.p__main__stock {
+    font-size: 18px;
+    margin-left: 10%;
+    font-weight: 600;
+    color: #272727;
+    line-height: 1.0;
+}
+
+.women1 {
+    position: absolute;
+    left: 55vw;
+    top: 145.5px;
+    width: auto;
+    height: 187px;
+}
+
+.categories {
+    margin-top: 24px;
+}
+
+.kateg {
+    display: flex;
+    font-family: 'Montserrat';
+}
+
+.item-order {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 10px;
+    width: 80vw;
+    margin-left: 2.5vw;
+    margin-bottom: 20px;
+}
+
+.number-order {
+    font-size: 17px;
+}
+
+.item-order > button {
+    border: 0;
+    background: transparent;
+    margin-left: auto;
+    margin-right: 1vw;
+}
+
+.status-order {
+    background-color: #43D5CA;
+    color: white;
+    padding: 2px 10px;
+    height: 19px;
+    text-align: center;
+    font-weight: 600;
+    margin-left: 6px;
+    transform: translateY(8%);
+    font-size: 10px;
+    border-radius: 16px;
+}
+
+.date-create-order {
+    color: #707579;
+    font-size: 15px;
+}
+
+.total-price-order {
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #707579;
+}
+
+.see__all, .see_all-link {
+    width: 150px;
+    text-align: right;
+    margin-left: auto;
+    margin-right: 0%;
+    color: #43D5CA;
+    border: 0;
+    font-weight: 600;
+    background-color: #F5F6FA;
+}
+
+a {
+    text-decoration: none;
+}
+
+.kat1 {
+    display: flex;
+    align-items: center;
+
+    background-color: #FFFFFF;
+    width: 90vw;
+    height: 90px;
+    border-radius: 2vh;
+    margin-top: 1.5vh;
+}
+
+.icon {
+    background-color: #F5F6FA;
+    border-radius: 50%;
+    margin-left: 1vh;
+    height: 6vh;
+    width: 6vh;
+    margin-top: 1vh;
+    margin-right: 1vh;
+}
+
+.icon__in {
+    margin-left: 16px;
+    margin-right: 16px;
+    padding: 14.5px;
+    background: #F5F6FA;
+    border-radius: 50%;
+    width: 57px;
+    height: 57px;
+}
+
+.text1 {
+    font-family: 'TT Firs Neue';
+    font-weight: 600;
+    margin-top: 1.5vh;
+    font-size: 17px;
+}
+
+.price {
+    font-family: 'PPNeueMachina';
+    font-size: 15px;
+    color: #707579;
+}
+
+.settings {
+    width: 52px;
+    height: 52px;
+    border-radius: 13px;
+    padding: 14px;
+    background-color: #FFFFFF;
+    opacity: 40%;
+    border: 0;
+}
+
+.stock {
+    margin-top: 3vh;
+    font-family: 'Montserrat';
+}
+
+.stocks {
+    margin-top: 20px;
+    display: flex;
+}
+
+.see__all1 {
+    margin-left: auto;
+    color: #43D5CA;
+
+}
+
+.stock1 {
+    display: flex;
+    margin-top: 1.5vh;
+    background-color: #FFFFFF;
+    width: 90vw;
+    height: 179px;
+    border-radius: 1vh;
+}
+
+.more {
+    margin-left: 10%;
+    margin-top: 10px;
+    background: #43D5CA;
+    border: 0;
+    min-width: 34px;
+    padding: 8px 12px 8px 12px;
+    gap: 6px;
+    border-radius: 20px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.doctor1 {
+    width: 122px;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1vh 1vh;
+}
+
+.span__stock {
+    color: #43D5CA;
+}
+
+.flex1 {
+    display: flex;
+    flex-flow: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-left: 1vh;
+    margin-top: 0px;
+    font-size: 1.8vh;
+    /*gap: 10px;*/
+}
+
+.see__all2 {
+    margin-left: 17vh;
+    color: #43D5CA;
+
+}
+
+.doctors {
+    display: flex;
+}
+
+.our__doctors {
+    margin-top: 3vh;
+    font-family: 'Montserrat';
+}
+
+.name {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.fullname {
+    font-weight: 600;
+}
+
+.anketa1 {
+    background-color: #ffffff;
+    border-radius: 1vh;
+    width: 209px;
+    height: 247px;
+    margin-right: 16px;
+    margin-top: 1.5vh;
+    display: inline-block;
+}
+
+.otkl1, .otkl2 {
+    display: inline-block;
+}
+
+.doctor_Uliya {
+    margin-left: auto;
+    margin-bottom: auto;
+    margin-bottom: 1vh;
+    width: 140px;
+    margin-right: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    height: 140px;
+}
+
+.prof {
+    margin-left: auto;
+    width: 68%;
+    font-size: 14px;
+    color: #8fa7a7;
+    margin-top: 0.2vh;
+    margin-right: auto;
+    text-align: left;
+}
+
+.stagh {
+    margin-top: 10px;
+    background-color: #F5F6FA;
+    width: 70%;
+    margin-left: 10%;
+    text-align: center;
+    border-radius: 2vh;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.lets {
+    color: #707579;
+    font-family: "PPNeueMachina";
+    vertical-align: auto;
+}
+
+.span__let {
+    color: #43D5CA;
+}
+
+.otklik {
+    display: flex;
+}
+
+.see__all3 {
+    color: #43D5CA;
+    margin-left: 21.5vh;
+}
+
+.otkliks {
+    margin-top: 3vh;
+    font-family: 'Montserrat';
+}
+
+.flex2 {
+    margin-top: 1.5vh;
+    display: flex;
+}
+
+.video2 {
+    border-radius: 2vh;
+    width: 17vh;
+    height: 24.5vh;
+}
+
+.video1 {
+    border-radius: 2vh;
+    width: 17vh;
+    height: 24.5vh;
+    margin-right: 2vh;
+}
+
+.bottom__top {
+    display: flex;
+    margin-left: 3vw;
+    justify-content: left;
+    height: auto;
+    margin-top: 0;
+}
+
+.bottom {
+    background-color: #FFFFFF;
+    width: 90vw;
+    margin-top: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-flow: column;
+    border-radius: 12px;
+    height: 340px;
+}
+
+.bottom__main__text > div {
+    justify-content: left;
+}
+
+.bottom__logo {
+    width: auto;
+    height: 30px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.bottom__p {
+    font-size: 34px;
+    margin-top: 0px;
+}
+
+.bottom__main__text {
+    margin-left: 3vw;
+    margin-top: 15px;
+}
+
+.phone1 {
+    width: auto;
+    height: 3vh;
+    margin-right: 1vh;
+}
+
+.number {
+    display: flex;
+    margin-bottom: 1vh;
+}
+
+.bottom__text {
+    color: #707579;
+    font-size: 15px;
+    font-family: 'Montserrat';
+}
+
+.svyaz {
+    color: #000000;
+    text-align: left;
+    font-family: 'TT Firs Neue';
+    font-weight: 600;
+
+}
+
+.bottom__mess {
+    display: flex;
+}
+
+.bottom__buttons {
+    margin-top: 2vh;
+}
+
+.teleg {
+    border: 0;
+    border-radius: 1.5vh;
+    background-color: #0088CC;
+    color: #FFFFFF;
+    font-family: 'Oddval';
+    font-weight: 600;
+    width: 42vw;
+    height: 45px;
+    margin-right: 1vw;
+    font-size: 15px;
+}
+
+.whats {
+    border: 0;
+    border-radius: 1.5vh;
+    background-color: #25D366;
+    color: #FFFFFF;
+    font-family: 'Oddval';
+    font-weight: 600;
+    width: 42vw;
+    height: 45px;
+    font-size: 15px;
+}
+
+.back__site {
+    background-color: #F5F6FA;
+    border: 0;
+    border-radius: 1.5vh;
+    background-color: #F5F6FA;
+    color: #43D5CA;
+    font-family: 'Oddval';
+    font-weight: 600;
+    width: 85vw;
+    height: 45px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+body {
+    background-color: #F5F6FA;
+}
+
+* {
+    font-family: "TT Firs Neue";
+}
+
+.content {
+    margin-left: 5vw;
+    width: 90vw;
+    margin-right: 5vw;
+}
+
+h2 {
+    margin-top: 20px;
+    margin-left: 24px;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.cart-item {
+    margin-top: 10px;
+    padding: 13px 15px;
+    width: 90vw;
+    height: 110px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+
+.cart-item > div {
+    margin-left: 10px;
+    width: 200px;
+}
+
+.icon__cart-item {
+    background-color: #F5F6FA;
+    width: 63px;
+    height: 63px;
+    border-radius: 50%;
+    padding: 14.5px;
+}
+
+.name__cart-item {
+    line-height: 22px;
+    letter-spacing: 0.15px;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.price__cart-item {
+    font-weight: 800;
+    font-size: 15px;
+    color: #43D5CA;
+}
+
+.old-price__cart-item {
+    color: #707579;
+    font-weight: 400;
+    opacity: 40%;
+    font-size: 12px;
+    line-height: 15px;
+}
+
+.delete-btn {
+    background: transparent;
+    border: 0;
+    margin-left: auto;
+    width: 28px;
+    height: 28px;
+}
+
+.total-section {
+    margin-top: 30px;
+    width: 90vw;
+    background-color: white;
+    padding: 10px;
+    border-radius: 12px;
+    padding-right: 16px;
+    padding-left: 16px;
+}
+
+.total-label {
+    margin-bottom: 20px;
+}
+
+.text-gray-500, .text-teal-400 {
+    margin-bottom: 5px;
+    color: #707579;
+    opacity: 40%;
+    font-size: 12px;
+}
+
+.pop-up-bar {
+    display: flex;
+    width: 100%;
+    padding: 0 2.1rem;
+    padding-top: 1rem;
+    /* margin-left: 10vw; */
+    /* margin-right: 10vw; */
+    /* margin-bottom: 2rem; */
+}
+
+.pop-up-bar > button {
+    padding: 8px;
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    transform: translate(0, -10%);
+    margin-left: auto;
+}
+
+.pop-up-bar > p {
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.text-gray-500 {
+    font-weight: 700;
+}
+
+.text-gray-400 {
+    font-size: 14px;
+    opacity: 40%;
+    color: #707579;
+}
+
+.total-sum {
+    color: #43D5CA;
+}
+
+.text-xl {
+    font-size: 20px;
+    line-height: 22px;
+    font-weight: 700;
+}
+
+.status-bin {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    width: 70vw;
+}
+
+.balance-widget {
+    width: 90vw;
+    height: 134px;
+    margin-left: 0vw;
+    border-radius: 12px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #E8EDFA;
+    margin-bottom: 1.5rem;
+}
+
+.acc-form {
+    margin-top: 30px;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+form > div > p {
+    color: #707579;
+    font-size: 13px;
+    margin-left: 16px;
+    width: 90%;
+
+}
+
+form > div > input {
+    background: white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 16px;
+    width: 90%;
+    padding: 8px 16px;
+    border: 0;
+    font-size: 17px;
+    border-radius: 12px;
+}
+
+form {
+    margin-top: 30px;
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90%;
+    padding: 0px;
+    border-radius: 12px;
+}
+
+.input_data > .data-account {
+    border: 0;
+    background: transparent;
+
+}
+
+.data-account-label {
+    color: #707579;
+    font-size: 15px;
+}
+
+hr {
+    height: 0;
+    border: none;
+    color: #707579;
+    border-top: 1px solid #707579;
+    opacity: 40%;
+
+}
+
+.label__balance-widget {
+    font-size: 15px;
+}
+
+.balance__balance-widget {
+    color: #43D5CA;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.btn-invite-friend {
+    background-color: #43D5CA;
+    border: 0;
+    color: white;
+    border-radius: 12px;
+    padding: 12px;
+    width: calc(80vw - 72px);
+
+    height: 48px;
+    font-weight: 600;
+}
+
+.clipboard-invite-link {
+    background-color: white;
+    padding: 12px;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    margin-left: 12px;
+    vertical-align: bottom;
+    border-radius: 12px;
+}
+
+.clipboard-invite-link > img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.bin-tip {
+    width: 70vw;
+    font-size: 17px;
+    font-weight: 400;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.friend-label {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    width: 70vw;
+}
+
+.friend-tip {
+    width: 60vw;
+    font-size: 16px;
+    font-weight: 400;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.promotion-day-label {
+    margin-top: 40px;
+    text-align: left;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.list-promotions {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 42vw 42vw;
+    grid-template-rows: 191px 191px;
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+
+}
+
+.btn-invite-friend > a > span {
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    font-family: "Oddval";
+
+}
+
+.list-categories {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 42vw 42vw;
+    /*grid-template-rows: 191px 191px;*/
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+    height: 95vh;
+    padding-bottom: 120px;
+    overflow: scroll;
+
+}
+
+.item-categorie {
+    display: flex;
+    flex-flow: column;
+    text-align: center;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    justify-content: center;
+}
+
+.icon-item__categorie {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 14.5px;
+    background-color: #F5F6FA;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    width: 63px;
+    height: 63px;
+}
+
+.name-item__categorie {
+    font-weight: 600;
+    font-size: 17px;
+
+}
+
+.price-item__categorie {
+    font-family: "PPNeueMachina";
+    font-size: 14px;
+
+}
+
+.item-promotion {
+    border-radius: 16px;
+    height: 191px;
+    background-color: #ffffff;
+
+}
+
+.top-div__item-promotion > img {
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    padding: 10px;
+    width: 63px;
+    height: 63px;
+
+}
+
+.all-promotions {
+    margin-top: 20px;
+    color: #43D5CA;
+    font-weight: 600;
+    background-color: rgba(67, 120, 255, 0.1);
+    border: 0;
+    border-radius: 12px;
+    width: 80vw;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    height: 42px;
+}
+
+.top-div__item-promotion {
+    border-top-right-radius: 12px;
+    border-top-left-radius: 12px;
+    height: 50%;
+    background-color: #EDF2FF;
+}
+
+.top-div__item-promotion > p {
+    background-color: #43D5CA;
+    color: white;
+    text-align: center;
+    font-family: "TT Firs Neue";
+    font-weight: 600;
+    position: relative;
+    top: 8px;
+    left: 8px;
+    font-size: 11px;
+    width: 90px;
+    padding: 3px;
+    border-radius: 11.52px;
+}
+
+.top-div__item-catalog {
+    border-top-right-radius: 12px;
+    border-top-left-radius: 12px;
+    height: 50%;
+    background-color: #EDF2FF;
+}
+
+.top-div__item-catalog > img {
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    transform: translate(0%, 15px);
+    padding: 10px;
+    width: 63px;
+    height: 63px;
+
+}
+
+.newPrice {
+    font-family: 'PPNeueMachina';
+    font-weight: 800;
+}
+
+.old-price-and-new {
+    display: flex;
+}
+
+.old-price-and-new > button {
+    margin-left: auto;
+    margin-right: 20px;
+    width: 24px;
+    height: 24px;
+    background-color: #43D5CA;
+    border: 0;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+
+.kat_flex {
+    display: flex;
+    margin-top: 3vh;
+}
+
+.cross1 {
+    margin-left: 27vh;
+    border: 0;
+    border-radius: 2vh;
+    width: 3vh;
+    height: 3vh;
+}
+
+.p_kat {
+    font-family: 'Montserrat';
+    font-size: 2vh;
+}
+
+.kat_page {
+    margin-top: 2vh;
+    font-family: 'Montserrat';
+}
+
+.item1 {
+    display: flex;
+    background-color: #ffffff;
+    width: 20vh;
+    height: 18vh;
+    margin-top: 2vh;
+    border-radius: 2vh;
+    margin-right: 2vh;
+}
+
+.svg1_main {
+    background-color: #F5F6FA;
+    border-radius: 50%;
+    width: 8vh;
+    height: 8vh;
+    margin-left: 6vh;
+    margin-top: 1.5vh;
+    padding: 1.5vh;
+}
+
+.svg_main_in {
+    width: auto;
+    height: 5vh;
+}
+
+.main__content__text {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 3vh;
+    margin-top: 1vh;
+}
+
+.main__content__text1 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 4vh;
+    margin-top: 1vh;
+}
+
+.main__content__text2 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 4vh;
+    margin-top: 1vh;
+    line-height: 2vh;
+}
+
+.main__content__text3 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 1.7vh;
+    margin-top: 1vh;
+}
+
+.main__content__text4 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 6.5vh;
+    margin-top: 1vh;
+}
+
+.main__content__text5 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 4.5vh;
+    margin-top: 1vh;
+}
+
+.main__content__text6 {
+    font-family: 'Montserrat';
+    font-weight: 600;
+    font-size: 2vh;
+    margin-left: 6vh;
+    margin-top: 1vh;
+}
+
+
+.main_kat_price {
+    font-family: 'Montserrat';
+    color: #707579;
+    margin-left: 6vh;
+    font-size: 1.7vh;
+}
+
+.main_kat_flex1 {
+    display: flex;
+}
+
+.red_circle {
+    background-color: #D54343;
+    width: 12px;
+    height: 12px;
+    font-weight: 600;
+    font-size: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: #ffffff;
+    transform: translate(180%, -50%);
+    position: absolute;
+}
+
+@media ( height < 770px ) {
+    form {
+        margin-top: 10px;
+    }
+
+    form > div > input {
+        margin-top: 5px;
+        margin-bottom: 5px;
+        padding: 14px 17px;
+        font-size: 16px;
+    }
+
+    form > div > p {
+        font-size: 9px;
+    }
+
+    .submit-order-btn {
+        height: 30px;
+        font-size: 13px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+}
+
+p {
+    color: black;
+}
