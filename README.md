@@ -1,3 +1,3 @@
-# promedline-miniapp
-# promedline-miniapp
-# promedline-miniapp
+# ProMedLine - Telegram Mini App
+
+Medical services booking application.

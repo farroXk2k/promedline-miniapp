@@ -1,8 +1,0 @@
-{
-  "name": "promedline-backend",
-  "buildCommand": "pip install -r requirements.txt",
-  "startCommand": "gunicorn app:app --bind 0.0.0.0:$PORT --workers 2",
-  "env": {
-    "PYTHON_VERSION": "3.11"
-  }
-}
