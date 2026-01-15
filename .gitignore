@@ -1,0 +1,10 @@
+.git
+node_modules
+__pycache__
+*.pyc
+.env.local
+.env
+dist/
+.DS_Store
+.vscode
+*.log
